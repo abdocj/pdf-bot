@@ -6,7 +6,7 @@ from PIL import Image, ImageOps
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandler, filters
 
-TOKEN = os.environ["BOT_TOKEN"]  # from @BotFather
+TOKEN = os.environ["9143937251:AAHUqDpf40fkdEbtRzOjHT2fKWMm1WpQ-Ag"]  # from @BotFather
 MAX_PHOTOS = 30
 
 
